@@ -1,0 +1,9 @@
+Funcionalidade: Pesquisa no Google # features/pesquisa.feature:3
+  Como um usuário
+  Eu quero poder pesquisar no Google
+  Para encontrar informações que preciso
+  Cenário: Realizar uma pesquisa simples no Google          # features/pesquisa.feature:8
+    Dado que eu estou na página inicial do Google           # features/steps/pesquisa_steps.py:8
+    Quando eu pesquiso por "Selenium com Python"            # features/steps/pesquisa_steps.py:18
+    Então devo ver resultados relacionados à minha pesquisa # features/steps/pesquisa_steps.py:24
+
